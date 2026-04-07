@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NewsTime</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: Arial, sans-serif; }
+    body { background: #0f172a; color: white; }
+
+    header {
+      display: flex; justify-content: space-between; align-items: center;
+      padding: 20px 50px; background: #020617;
+      position: sticky; top: 0; z-index: 1000;
+    }
+
+    header h1 { color: #38bdf8; }
+
+    nav a {
+      color: white; margin-left: 20px; text-decoration: none;
+      transition: 0.3s;
+    }
+
+    nav a:hover { color: #38bdf8; }
+
+    .hero {
+      text-align: center; padding: 100px 20px;
+      background: linear-gradient(135deg, #0f172a, #1e293b);
+    }
+
+    .hero h2 { font-size: 40px; margin-bottom: 20px; }
+    .hero p { color: #94a3b8; margin-bottom: 30px; }
+
+    .hero button {
+      padding: 12px 25px; border: none; border-radius: 10px;
+      background: #38bdf8; color: black; font-size: 16px;
+      cursor: pointer;
+    }
+
+    section { padding: 60px 50px; }
+
+    h2.section-title {
+      margin-bottom: 30px;
+      color: #38bdf8;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: #1e293b;
+      padding: 20px;
+      border-radius: 15px;
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 10px 20px rgba(0,0,0,0.5);
+    }
+
+    .card h3 { margin-bottom: 10px; }
+    .card p { color: #94a3b8; }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #020617;
+      margin-top: 50px;
+      color: #94a3b8;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>NewsTime</h1>
+  <nav>
+    <a href="#">Главная</a>
+    <a href="#tech">Технологии</a>
+    <a href="#sport">Спорт</a>
+    <a href="#games">Игры</a>
+    <a href="#world">Мир</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h2>Последние новости мира 🌍</h2>
+  <p>Будь в курсе самых свежих событий каждый день</p>
+  <button onclick="document.getElementById('tech').scrollIntoView({behavior:'smooth'})">Читать новости</button>
+</section>
+
+<!-- ТЕХНОЛОГИИ -->
+<section id="tech">
+  <h2 class="section-title">Технологии</h2>
+  <div class="grid">
+    <div class="card"><h3>AI развивается</h3><p>Новые модели искусственного интеллекта удивляют возможностями.</p></div>
+    <div class="card"><h3>Смартфоны 2026</h3><p>Новые флагманы получили мощные процессоры.</p></div>
+    <div class="card"><h3>Роботы</h3><p>Роботы всё чаще используются в повседневной жизни.</p></div>
+    <div class="card"><h3>VR технологии</h3><p>Виртуальная реальность становится доступнее.</p></div>
+    <div class="card"><h3>Кибербезопасность</h3><p>Новые угрозы требуют защиты данных.</p></div>
+    <div class="card"><h3>Космос</h3><p>Запуски ракет становятся регулярными.</p></div>
+  </div>
+</section>
+
+<!-- СПОРТ -->
+<section id="sport">
+  <h2 class="section-title">Спорт</h2>
+  <div class="grid">
+    <div class="card"><h3>Футбол</h3><p>Сенсационная победа в финале.</p></div>
+    <div class="card"><h3>Баскетбол</h3><p>Лучшие игроки сезона.</p></div>
+    <div class="card"><h3>Теннис</h3><p>Новый чемпион турнира.</p></div>
+    <div class="card"><h3>UFC</h3><p>Яркий бой завершился нокаутом.</p></div>
+    <div class="card"><h3>Олимпиада</h3><p>Подготовка к новым играм.</p></div>
+    <div class="card"><h3>Киберспорт</h3><p>Команды соревнуются за миллионы.</p></div>
+  </div>
+</section>
+
+<!-- ИГРЫ -->
+<section id="games">
+  <h2 class="section-title">Игры</h2>
+  <div class="grid">
+    <div class="card"><h3>Новый шутер</h3><p>Выход долгожданной игры.</p></div>
+    <div class="card"><h3>Обновление</h3><p>Популярная игра получила патч.</p></div>
+    <div class="card"><h3>GTA</h3><p>Новые слухи о продолжении.</p></div>
+    <div class="card"><h3>Инди игры</h3><p>Маленькие проекты набирают популярность.</p></div>
+    <div class="card"><h3>Консоли</h3><p>Новые версии приставок.</p></div>
+    <div class="card"><h3>Онлайн игры</h3><p>Рост популярности мультиплеера.</p></div>
+  </div>
+</section>
+
+<!-- МИР -->
+<section id="world">
+  <h2 class="section-title">Мир</h2>
+  <div class="grid">
+    <div class="card"><h3>Политика</h3><p>Важные мировые события.</p></div>
+    <div class="card"><h3>Экономика</h3><p>Изменения на рынках.</p></div>
+    <div class="card"><h3>Природа</h3><p>Климатические изменения.</p></div>
+    <div class="card"><h3>Наука</h3><p>Новые открытия ученых.</p></div>
+    <div class="card"><h3>Общество</h3><p>Социальные изменения.</p></div>
+    <div class="card"><h3>Путешествия</h3><p>Лучшие места для отдыха.</p></div>
+  </div>
+</section>
+
+<footer>
+  © 2026 NewsTime | Сделано Алматом Чингизом и Нурмухаммедом
+</footer>
+
+</body>
+</html>
