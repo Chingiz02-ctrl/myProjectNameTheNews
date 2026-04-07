@@ -1,0 +1,2 @@
+# myProjectNameTheNews
+Проект
